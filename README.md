@@ -44,4 +44,5 @@
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/lucid-wake.git
+   git clone https://github.com/
+alihaider1001/lucid-wake.git
