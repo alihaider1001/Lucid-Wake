@@ -1,0 +1,6 @@
+{
+  "name": "Lucid Wake",
+  "description": "Lucid Wake is an intelligent circadian alarm and sleep cycle optimizer featuring AI sleep cycle analysis, smart wake-up windows, personalized voice affirmations, and evidence-based sleep themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

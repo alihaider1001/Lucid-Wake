@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54">
+
+        <!-- 90-Minute Ultradian Orbit (Deep Blue subtle ring within safe zone) -->
+        <path
+            android:pathData="M54,27 C68.91,27 81,39.09 81,54 C81,68.91 68.91,81 54,81 C39.09,81 27,68.91 27,54"
+            android:strokeWidth="2"
+            android:strokeColor="#7BA4C2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.4" />
+
+        <!-- Nocturnal Crescent Moon Curve (Soft Dusty Blue Sleep Phase) -->
+        <path
+            android:pathData="M50,33 C39.5,33 31,41.5 31,52 C31,62.5 39.5,71 50,71 C44,67 40,60 40,52 C40,44 44,37 50,33 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="31"
+                    android:startY="33"
+                    android:endX="50"
+                    android:endY="71"
+                    android:type="linear">
+                    <item android:color="#93C5FD" android:offset="0.0" />
+                    <item android:color="#475569" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Lucid Awakening Sun (Warm Amber Dawn Rising - Radiance) -->
+        <path
+            android:pathData="M59,41 C66.18,41 72,46.82 72,54 C72,61.18 66.18,67 59,67 C51.82,67 46,61.18 46,54 C46,46.82 51.82,41 59,41 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="46"
+                    android:startY="41"
+                    android:endX="72"
+                    android:endY="67"
+                    android:type="linear">
+                    <item android:color="#FDE047" android:offset="0.0" />
+                    <item android:color="#F59E0B" android:offset="0.6" />
+                    <item android:color="#EA580C" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Lucid Dawn Horizon Awakening Curve -->
+        <path
+            android:pathData="M32,68 C42,63 50,74 62,68 C68,65 74,67 77,70"
+            android:strokeWidth="2.5"
+            android:strokeColor="#F59E0B"
+            android:strokeLineCap="round" />
+
+        <path
+            android:pathData="M36,73 C44,69 52,77 62,73 C68,70 72,72 74,74"
+            android:strokeWidth="1.5"
+            android:strokeColor="#7BA4C2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.75" />
+
+        <!-- Lucid Clarity Sparkle (Mental Sharpness & Awake Readiness) -->
+        <path
+            android:pathData="M68,32 L69.5,35 L72.5,36.5 L69.5,38 L68,41 L66.5,38 L63.5,36.5 L66.5,35 Z"
+            android:fillColor="#FEF08A" />
+
+        <path
+            android:pathData="M76,43 L76.8,44.8 L78.6,45.6 L76.8,46.4 L76,48.2 L75.2,46.4 L73.4,45.6 L75.2,44.8 Z"
+            android:fillColor="#FDE68A" />
+
+    </group>
+</vector>
